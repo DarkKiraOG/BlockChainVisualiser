@@ -1,0 +1,19 @@
+# C:\Users\Dell\Desktop\Ocaml\_opam\bin\dune.exe exec ./main.exe
+# OCAMLPARAM: unset
+# Shared cache: enabled-except-user-rules
+# Shared cache location:
+# C:\Users\Dell\AppData\Local\Microsoft\Windows\INetCache\dune\db
+# Workspace root: "C:\\Users\\Dell\\Desktop\\Ocaml\\2011"
+# Auto-detected concurrency: 8
+# Dune context:
+#  { name = "default"
+#  ; kind = "default"
+#  ; profile = Dev
+#  ; merlin = true
+#  ; fdo_target_exe = None
+#  ; build_dir = In_build_dir "default"
+#  ; instrument_with = []
+#  }
+$ C:\Users\Dell\Desktop\Ocaml\_opam\bin\ocamlc.opt.exe -config > C:\Users\Dell\AppData\Local\Temp\dune_f6ec3a_output
+$ (cd _build/default && C:\Users\Dell\Desktop\Ocaml\_opam\bin\ocamlopt.opt.exe -w @1..3@5..28@30..39@43@46..47@49..57@61..62-40 -strict-sequence -strict-formats -short-paths -keep-locs -w -26 -w -33 -w -40 -g -I .main.eobjs/byte -I .main.eobjs/native -I C:/Users/Dell/Desktop/Ocaml/_opam/lib/ocaml\threads -I C:/Users/Dell/Desktop/Ocaml/_opam/lib/ocaml\unix -I C:\Users\Dell\Desktop\Ocaml\_opam\lib\bigarray-compat -I C:\Users\Dell\Desktop\Ocaml\_opam\lib\cairo2 -I C:\Users\Dell\Desktop\Ocaml\_opam\lib\cstruct -I C:\Users\Dell\Desktop\Ocaml\_opam\lib\hex -I C:\Users\Dell\Desktop\Ocaml\_opam\lib\lablgtk3 -I C:\Users\Dell\Desktop\Ocaml\_opam\lib\nocrypto -I C:\Users\Dell\Desktop\Ocaml\_opam\lib\parsexp -I C:\Users\Dell\Desktop\Ocaml\_opam\lib\ppx_deriving/runtime -I C:\Users\Dell\Desktop\Ocaml\_opam\lib\ppx_sexp_conv\runtime-lib -I C:\Users\Dell\Desktop\Ocaml\_opam\lib\sexplib -I C:\Users\Dell\Desktop\Ocaml\_opam\lib\sexplib0 -I C:\Users\Dell\Desktop\Ocaml\_opam\lib\zarith -cmi-file .main.eobjs/byte/dune__exe__Main.cmi -no-alias-deps -opaque -o .main.eobjs/native/dune__exe__Main.cmx -c -impl main.ml)
+$ (cd _build/default && C:\Users\Dell\Desktop\Ocaml\_opam\bin\ocamlopt.opt.exe -w @1..3@5..28@30..39@43@46..47@49..57@61..62-40 -strict-sequence -strict-formats -short-paths -keep-locs -w -26 -w -33 -w -40 -g -o main.exe C:/Users/Dell/Desktop/Ocaml/_opam/lib/ocaml\unix\unix.cmxa C:/Users/Dell/Desktop/Ocaml/_opam/lib/ocaml\threads\threads.cmxa C:\Users\Dell\Desktop\Ocaml\_opam\lib\cairo2\cairo.cmxa -I C:\Users\Dell\Desktop\Ocaml\_opam\lib\cairo2 C:\Users\Dell\Desktop\Ocaml\_opam\lib\lablgtk3\lablgtk3.cmxa -I C:\Users\Dell\Desktop\Ocaml\_opam\lib\lablgtk3 C:\Users\Dell\Desktop\Ocaml\_opam\lib\bigarray-compat\bigarray_compat.cmxa C:\Users\Dell\Desktop\Ocaml\_opam\lib\cstruct\cstruct.cmxa -I C:\Users\Dell\Desktop\Ocaml\_opam\lib\cstruct C:\Users\Dell\Desktop\Ocaml\_opam\lib\zarith\zarith.cmxa -I C:\Users\Dell\Desktop\Ocaml\_opam\lib\zarith C:\Users\Dell\Desktop\Ocaml\_opam\lib\sexplib0\sexplib0.cmxa C:\Users\Dell\Desktop\Ocaml\_opam\lib\parsexp\parsexp.cmxa C:\Users\Dell\Desktop\Ocaml\_opam\lib\sexplib\sexplib.cmxa C:\Users\Dell\Desktop\Ocaml\_opam\lib\ppx_sexp_conv\runtime-lib/ppx_sexp_conv_lib.cmxa C:\Users\Dell\Desktop\Ocaml\_opam\lib\ppx_deriving/runtime\ppx_deriving_runtime.cmxa C:\Users\Dell\Desktop\Ocaml\_opam\lib\nocrypto\nocrypto.cmxa -I C:\Users\Dell\Desktop\Ocaml\_opam\lib\nocrypto C:\Users\Dell\Desktop\Ocaml\_opam\lib\hex\hex.cmxa .main.eobjs/native/dune__exe__Main.cmx)
