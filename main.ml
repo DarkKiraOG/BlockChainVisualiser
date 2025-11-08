@@ -298,30 +298,6 @@ let build_blockchain_tab () =
   render ();
   v#coerce
 
-let main () =
-  let _ = GtkMain.Main.init () in
-  let window = GWindow.window ~title:"PoS Blockchain Tutorial" ~width:900 ~height:700 () in
-  window#connect#destroy ~callback:GtkMain.Main.quit |> ignore;
-  let notebook = GPack.notebook ~tab_pos:`TOP ~scrollable:true ~packing:window#add () in
-
-  let add_tab title widget =
-    let tab = GMisc.label ~text:title () in
-    ignore (notebook#append_page ~tab_label:tab#coerce widget)
-  in
-
-  (* Tab 1: Hash (implemented) *)
-  add_tab "1. Hash" (build_hash_tab ());
-
-  (* Tab 2: Block (implemented) *)
-  add_tab "2. Block" (build_block_tab ());
-
-  (* Tab 3: Genesis (implemented) *)
-  add_tab "3. Genesis" (build_genesis_tab ());
-
-  (* Tab 4: Blockchain (implemented basic chain and tamper) *)
-  add_tab "4. Blockchain" (build_blockchain_tab ());
-  
-  (* Tab 5: Validators & Stake (probability display) *)
   let build_stake_tab () =
     let v = GPack.vbox ~spacing:6 () in
     let _title = GMisc.label ~text:"Validators, Stake & Tokens – Probability" ~packing:v#pack () in
@@ -351,11 +327,8 @@ let main () =
     ignore (a_scale#connect#value_changed ~callback:update);
     ignore (b_scale#connect#value_changed ~callback:update);
     v#coerce
-  in
-  add_tab "5. Validators & Stake" (build_stake_tab ());
 
-  (* Tab 6: Randomness & Proposer Selection *)
-  let build_random_tab () =
+    let build_random_tab () =
     let v = GPack.vbox ~spacing:6 () in
     let _title = GMisc.label ~text:"Randomness & Proposer Selection" ~packing:v#pack () in
     let _desc = GMisc.label ~text:"Select proposer with a visible seed; selection is stake-weighted." ~packing:v#pack () in
@@ -399,7 +372,34 @@ let main () =
     in
     ignore (select_btn#connect#clicked ~callback:on_select);
     v#coerce
+
+let main () =
+  let _ = GtkMain.Main.init () in
+  let window = GWindow.window ~title:"PoS Blockchain Tutorial" ~width:900 ~height:700 () in
+  window#connect#destroy ~callback:GtkMain.Main.quit |> ignore;
+  let notebook = GPack.notebook ~tab_pos:`TOP ~scrollable:true ~packing:window#add () in
+
+  let add_tab title widget =
+    let tab = GMisc.label ~text:title () in
+    ignore (notebook#append_page ~tab_label:tab#coerce widget)
   in
+
+  (* Tab 1: Hash (implemented) *)
+  add_tab "1. Hash" (build_hash_tab ());
+
+  (* Tab 2: Block (implemented) *)
+  add_tab "2. Block" (build_block_tab ());
+
+  (* Tab 3: Genesis (implemented) *)
+  add_tab "3. Genesis" (build_genesis_tab ());
+
+  (* Tab 4: Blockchain (implemented basic chain and tamper) *)
+  add_tab "4. Blockchain" (build_blockchain_tab ());
+  
+  (* Tab 5: Validators & Stake (probability display) *)
+  add_tab "5. Validators & Stake" (build_stake_tab ());
+
+  (* Tab 6: Randomness & Proposer Selection *)
   add_tab "6. Randomness" (build_random_tab ());
 
   window#show ();
